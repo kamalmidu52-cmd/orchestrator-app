@@ -1,0 +1,23 @@
+{
+  "build": {
+    "services": {
+      "backend": {
+        "rootDir": "server",
+        "start": "npm start",
+        "build": "npm install && npm run build",
+        "env": "node"
+      },
+      "frontend": {
+        "rootDir": "web",
+        "start": "npm run preview",
+        "build": "npm install && npm run build",
+        "env": "node"
+      }
+    }
+  },
+  "plugins": {
+    "postgresql": {
+      "name": "db"
+    }
+  }
+}
